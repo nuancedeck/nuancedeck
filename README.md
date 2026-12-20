@@ -1,4 +1,9 @@
-<h1 align="center">NuanceDeck</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
+    <img src="images/logo-light.png" alt="NuanceDeck" width="460">
+  </picture>
+</h1>
 
 <p align="center"><strong>Learn Russian and French vocabulary in context, with the grammar on every card.</strong></p>
 
